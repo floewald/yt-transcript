@@ -2,13 +2,20 @@
 
 A small Python tool to download a YouTube video's transcript and save it as JSON.
 
+## Prerequisites
+
+- Python 3.10+ (`python3 --version` to check)
+
 ## Install
 
 ```bash
-python3 -m venv .venv
-source .venv/bin/activate
-pip install -e ".[dev]"
+python3 -m venv .venv          # create an isolated environment
+source .venv/bin/activate       # activate it (do this in every new shell)
+pip install -e ".[dev]"         # install the tool + dev deps
 ```
+
+While the venv is active your prompt shows `(.venv)` and the `yt-transcript`
+command is available. Run `deactivate` to leave it.
 
 ## Usage
 
